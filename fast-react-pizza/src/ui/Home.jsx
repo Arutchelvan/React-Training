@@ -1,6 +1,8 @@
+import { useSelector } from "react-redux";
 import CreateUser from "../features/user/CreateUser";
 
 function Home() {
+  const username = useSelector((state) => state.user.username);
   return (
     <div className="sm-my-16 my-10 text-center">
       <h1 className="mb-8 text-xl font-semibold text-stone-700 md:text-3xl">
