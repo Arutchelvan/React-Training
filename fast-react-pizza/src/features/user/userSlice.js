@@ -54,7 +54,8 @@ const userSlice = createSlice({
       })
       .addCase(fetchAddress.rejected, (state, action) => {
         state.status = "error";
-        state.error = action.error.message;
+        state.error =
+          "There are error in fetching data. So, manually update the address on the field.";
       }),
 });
 
